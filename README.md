@@ -91,6 +91,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [Dutify Hub - AI meeting notes: records meetings from the desktop or phone app and writes the transcript, summary and action items, with a Local mode that keeps it all on your device. Free plan with 3 hours a month](https://hub.dutify.ai)
 
 ## 🤖 Automation
 
