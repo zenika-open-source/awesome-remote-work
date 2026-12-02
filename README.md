@@ -145,6 +145,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Twitch](https://www.twitch.tv/)
 - [Open Broadcaster Software OBS](https://obsproject.com/fr)
 - [CountLink](https://countlink.app) - Free, no-signup shared countdown timer. Set a duration or a target time, copy the link, and every device that opens it counts down to the exact same instant — handy for a synced "starting in..." countdown before a stream or webinar begins.
+- [Friends Fill My Advent](https://friendsfillmyadvent.com/virtual-advent-calendar-for-teams) - Free, no-signup collaborative digital advent calendar (7, 12, or 24 doors) where remote teammates leave async daily appreciation notes that unlock at local midnight.
 - [Livestorm](https://livestorm.co/fr/)
 - [Remo](https://remo.co/)
 - [Hopin](https://hopin.to/)
