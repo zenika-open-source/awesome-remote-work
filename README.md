@@ -189,6 +189,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [RemoteJobs.lat](https://remotejobs.lat) - Remote job board for Latin American tech professionals.
 - [Jobs in JS](https://jobsinjs.com/remote-javascript-jobs/) - Remote JavaScript jobs.
 - [AI Gig Scout](https://aigigscout.com/?utm_source=zenika&utm_medium=directory&utm_campaign=aigigscout_growth) - Free directory of remote AI training, evaluation and expert gigs from Micro1, Mercor, SME Careers and more. No account needed.
+- [LokerDollar](https://lokerdollar.com/en) - Remote jobs paid in USD for talent in Indonesia, with salary data by role and hiring guides for employers.
 
 ## 🏡 Equipment
 
