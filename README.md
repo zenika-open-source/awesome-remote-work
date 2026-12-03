@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [Dutify Cloud - Project and task management for distributed teams: boards, calendar, Gantt, sprints and a public intake form in one workspace. Free for up to 5 people](https://dutify.cloud)
 
 ## 🤖 Automation
 
