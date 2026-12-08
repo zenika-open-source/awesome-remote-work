@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay), instant Travel eSIMs across 150+ countries, and ~20,000 digital gift cards for distributed teams and global remote workers.
 
 ## 🤖 Automation
 
