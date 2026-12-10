@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [Pine Shortcut - Text expander for Windows, Mac and the web: type /thanks and get the full reply, with fill-in fields and shared team snippets](https://pineshortcut.com/en)
 
 ## 🤖 Automation
 
