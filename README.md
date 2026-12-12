@@ -89,7 +89,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Calendly helps you schedule meetings without the back-and-forth emails](https://calendly.com/)
 - [Matrix - An open network for secure, decentralized communication](https://matrix.org/)
 - [Dotstorming - A space for real-time group brainstorming and decision making](https://dotstorming.com/)
-- [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
+- [Taskade - Collaborative workspace for team projects and notes, with AI agents and automations](https://www.taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
 
