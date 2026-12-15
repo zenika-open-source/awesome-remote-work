@@ -118,6 +118,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [RunJS, A playground for JavaScript and TypeScript](https://runjs.dev/)
 - [Git Handover with mob](https://mob.sh)
 - [Code With Me by Jetbrains](https://plugins.jetbrains.com/plugin/14896-code-with-me)
+- [Doubles, Remote pair programming for Mac where your pair joins from a browser](https://doubles.dev)
 
 ## 🎓 Education
 
