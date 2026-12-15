@@ -192,6 +192,8 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [AI Gig Scout](https://aigigscout.com/?utm_source=zenika&utm_medium=directory&utm_campaign=aigigscout_growth) - Free directory of remote AI training, evaluation and expert gigs from Micro1, Mercor, SME Careers and more. No account needed.
 - [vaguinhas](https://vaguinhas.com.br) - Remote and hybrid jobs in Brazil, in Portuguese, collected daily from companies' own career pages.
 
+- [OpenRadar](https://openradar.fun) - Open-source search engine aggregating tech jobs and freelance contracts across Telegram, RSS feeds, HeadHunter, and career sites with salary analytics and public API.
+
 ## 🏡 Equipment
 
 To help organize your self and have a good position while working @home, [here is a list of tested equipment by zenika Consultant](awesome-remote-equipment-fr.md)
