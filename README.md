@@ -166,6 +166,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [flat.social - fun & playful virtual spaces](https://flat.social/)
 - [Kumospace, Make meaningful connections in unforgettable virtual spaces](https://www.kumospace.com/)
 - [Eventfinity, The Best All-In-One Hybrid Event Platform](https://www.eventfinity.co/)
+- [Kudos Group Card (by suyue lab)](https://xbtsc.com/tools/xmas-group-card?utm_source=github_awesome&utm_medium=referral&utm_campaign=xmas_window_2026) - Zero-login group holiday & celebration greeting card wall for remote teams. Collect sticky-note messages from teammates via one link; free for up to 5 signers (optional $12.9 one-time unlock for unlimited team boards & HD keepsake export).
 
 ## 🧳 Jobs
 
