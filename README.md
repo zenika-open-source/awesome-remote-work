@@ -166,6 +166,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [flat.social - fun & playful virtual spaces](https://flat.social/)
 - [Kumospace, Make meaningful connections in unforgettable virtual spaces](https://www.kumospace.com/)
 - [Eventfinity, The Best All-In-One Hybrid Event Platform](https://www.eventfinity.co/)
+- [PickerSpin Live, a shared spinning wheel for picking giveaway winners or the next speaker; attendees join with a code and see the same spin](https://pickerspin.co/live/)
 
 ## 🧳 Jobs
 
