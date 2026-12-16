@@ -76,6 +76,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Google Meet Grid View to show everyone in the Meet](https://chrome.google.com/webstore/detail/google-meet-grid-view/bjkegbgpfgpikgkfidhcihhiflbjgfic)
 - [Microsoft's solution for COVID-19 is a free Teams subscription for six months
 ](https://www.pcworld.com/article/3530374/microsofts-solution-for-covid-19-is-a-free-teams-subscription-for-six-months.html)
+- [BaseHour, free time tracking for any team size, with web, Android and desktop apps](https://basehour.com/)
 - [Slack, platform for team communication](https://slack.com/)
 - [Discord, modern voice & text chat app](https://discordapp.com/)
 - [Miro, online collaborative whiteboarding platform](https://miro.com/)
