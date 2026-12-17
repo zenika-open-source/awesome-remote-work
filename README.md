@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [Global EOR vs. Local Entity Breakeven & Social Tax Calculator - Free client-side FinOps model comparing Employer of Record ($599/mo + FX spread) against local subsidiary incorporation across 23 countries](https://useaitools.me/tools/eor-vs-local-entity-breakeven-calculator/)
 
 ## 🤖 Automation
 
