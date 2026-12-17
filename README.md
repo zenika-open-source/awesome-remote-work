@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [HoursSolved, free work hours and time card calculator with breaks and weekly overtime, no registration required](https://hourssolved.com)
 
 ## 🤖 Automation
 
@@ -157,6 +158,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Speakeasy: A place for communities and friends](https://speakeasy.co/)
 - [Gather, Better spaces to gather around](https://gather.town/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [HoursSolved, free work hours and time card calculator with breaks and weekly overtime, no registration required](https://hourssolved.com)
 - [PlaceMeet](https://www.placemeet.fr)
 - [SpatialChat](https://spatial.chat/)
 - [Imagina - The application of connected places](https://imagina.io/)
