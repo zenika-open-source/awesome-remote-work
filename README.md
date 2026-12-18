@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [Awesome Website Blockers - Open-source curated comparison of website blockers, short-video filters, and distraction-free setup guides](https://github.com/Eric-World-dev/awesome-website-blockers)
 
 ## 🤖 Automation
 
