@@ -118,6 +118,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [RunJS, A playground for JavaScript and TypeScript](https://runjs.dev/)
 - [Git Handover with mob](https://mob.sh)
 - [Code With Me by Jetbrains](https://plugins.jetbrains.com/plugin/14896-code-with-me)
+- [Pair With Me, Live pair programming across VS Code (and forks) and IntelliJ-platform IDEs. Edit the same project together, each in your own editor. Shared terminals, end-to-end encrypted.](https://pairwithme.dev/)
 
 ## 🎓 Education
 
