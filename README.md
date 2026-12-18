@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [LofiHood - lofi music player in the Mac menu bar for focused remote work: 51 offline tracks, rain/vinyl/wind background sounds and 25/50-minute focus sessions (macOS 15+, free with an optional one-time Pro)](https://lofihood.com/?utm_source=awesome-remote-work&utm_medium=listing&utm_campaign=lofihood-directories)
 
 ## 🤖 Automation
 
