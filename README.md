@@ -166,6 +166,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [flat.social - fun & playful virtual spaces](https://flat.social/)
 - [Kumospace, Make meaningful connections in unforgettable virtual spaces](https://www.kumospace.com/)
 - [Eventfinity, The Best All-In-One Hybrid Event Platform](https://www.eventfinity.co/)
+- [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) - Free, no-signup browser tool to convert webinar and stream captions between SubRip (.srt) and WebVTT (.vtt), shift timestamps after trimming intros, extract HTML transcripts, and check WCAG 2.2 audio description pause gaps locally with zero uploads.
 
 ## 🧳 Jobs
 
