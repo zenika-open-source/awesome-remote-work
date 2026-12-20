@@ -93,6 +93,8 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
 
+- [DeviceSolved, free browser device tests for microphone, webcam, keyboard, mouse, screen and touchscreen; tests run locally, no signup](https://www.devicesolved.com)
+
 ## 🤖 Automation
 
 - [Geekbot, Asynchronous stand-up meetings in Slack](https://geekbot.com/)
