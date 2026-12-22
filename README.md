@@ -92,6 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
+- [DinePoll](https://dinepoll.com/) - Quick group poll from one link: type a question and choices, or search restaurants for a team lunch, and coworkers vote in their browser. Free, no account, nothing to install in Slack or Teams.
 
 ## 🤖 Automation
 
