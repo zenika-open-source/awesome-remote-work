@@ -67,6 +67,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [How to check visa requirements for a team offsite by Altavelo](https://altavelo.eu/blog/how-to-check-visa-requirements-for-a-team-offsite)
 
 ## 💪 Productivity
+- [Call.md](https://videodb.io/apps/call-md?utm_source=github.com/zenika-open-source/awesome-remote-work&utm_medium=directory) - A meeting recorder that helps during the call. Ask Claude or ChatGPT about the live transcript and get coaching tips. No bot joins.
 - [Notah.ai - AI-powered meeting notes, transcription, and action items, an AI Executive Assistant](https://notah.ai)
 - [Remote Resources from collaborationsuperpowers: Everything you need to get started working remotely!](https://www.collaborationsuperpowers.com/remote-resources/)
 - [Edworking, One platform for you and your team](https://www.edworking.com)
