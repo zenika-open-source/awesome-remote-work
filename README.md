@@ -198,6 +198,7 @@ To help organize your self and have a good position while working @home, [here i
 - [Elgato Game Capture](https://www.elgato.com/fr)
 - [Blackmagic Design ATEM Mini - a live production switcher](https://www.blackmagicdesign.com/products/atemmini)
 - [Poxture App - a glow under your menu bar when you slouch or lean in, and how to fix it (macOS app, Apple Silicon, macOS 15+)](https://poxture.com)
+- [UpWise Ergonomic Desk Height Calculator - free browser tool and open-source CLI to compute ideal sitting desk, chair, monitor, and standing desk heights from your height (ANSI/HFES 100 & OSHA)](https://upwiseposture.com/tools/ergonomic-height-calculator.html)
 
 
 # ✨ Contributors
