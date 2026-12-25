@@ -38,7 +38,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [How to Build Culture in a Remote Team by Zapier](https://zapier.com/learn/remote-work/how-build-culture-remote-team/)
 - [All Remote from GitLab](https://about.gitlab.com/company/culture/all-remote/)
 - [What is Remote Work? by Buffer](https://open.buffer.com/remote-work/)
-- [The manager’s manual for remote work by Slack](https://slackhq.com/manager-manual-for-remote-work) [The ultimate guide to remote meetings in 2020 by Slack](https://slackhq.com/ultimate-guide-remote-meetings)
+- [The manager’s manual for remote work by Slack](https://slackhq.com/manager-manual-for-remote-work)
 - [How to remote on Dev.to](https://dev.to/andydangerous/how-to-remote)
 - [Remote Work Tips for Teams on Dev.to](https://dev.to/laurieontech/remote-work-tips-for-teams-51ap)
 - [Remote work: The Open Source Way on Dev.to](https://dev.to/anajsana95/remote-work-the-open-source-way-i52)
@@ -46,7 +46,6 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Agile work from home tools for large organizations by Ativo](https://ativo.io/blog/agile-work-from-home-tools-for-large-organizations/)
 - [Remote Working Guide by Appsmith](https://www.appsmith.com/posts/remote-working-guide/)
 - [Tips for remote working tools and practices by Novoda](https://blog.novoda.com/our-top-tips-for-remote-working-tools-and-practices/)
-- [Best Practices for Leading Remote Teams by Fellow app](https://fellow.app/blog/2019/best-practices-for-leading-remote-teams/)
 - [Work from Home: Challenges & Tips](https://xeraa.net/talks/work-from-home-challenges-tips/)
 - [A Curated List of the Best Remote Work Resources by Loom](https://www.loom.com/blog/best-remote-work-resources)
 - [5 tips for ramping up on remote work in a hurry by Atlassian](https://www.atlassian.com/blog/teamwork/remote-work-productivity)
@@ -57,14 +56,13 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [How to successfully work from home: strategies for remote work by CircleCI](https://circleci.com/blog/maslow-s-hierarchy-of-remote-worker-needs/)
 - [The Remote Way by Over Engineering](https://medium.com/over-engineering/the-remote-way-805e3e37bad6)
 - [The Five Levels of Remote Work — and why you’re probably at Level 2](https://medium.com/swlh/the-five-levels-of-remote-work-and-why-youre-probably-at-level-2-ccaf05a25b9c)
-- [22 tips for coaching remote teams by Zenika](https://medium.zenika.com/22-tips-for-coaching-remote-teams-1e04232f9607)
 - [Remote Working Resource Hub by Workplace / Facebook](https://www.facebook.com/workplace/remote-working-resource-hub)
 - [8 tips for getting it done when working from home by Gsuite / Google](https://www.blog.google/products/g-suite/8-tips-for-working-from-home/)
 - [Maintain connection with your team while working remote by Simon Sinek](https://simonsinek.com/commit/huddle-how-to/)
-- [Effective Home Office](https://effectivehomeoffice.com/)
 - [The Remote Product Manager's Playbook](https://www.productcompass.pm/p/the-remote-product-manager-playbook)
 - [Remote Excellence](https://remote-excellence.guide) - 40 principles for running remote-first teams, covering trust, async communication, tools, hiring, and scaling
 - [How to check visa requirements for a team offsite by Altavelo](https://altavelo.eu/blog/how-to-check-visa-requirements-for-a-team-offsite)
+- [StayAndLift](https://stayandlift.com/) - Global index ranking 25 remote-work hubs on gym access, day-pass costs, walkability, and stays, with open CSV/JSON scorecard data.
 
 ## 💪 Productivity
 - [Notah.ai - AI-powered meeting notes, transcription, and action items, an AI Executive Assistant](https://notah.ai)
