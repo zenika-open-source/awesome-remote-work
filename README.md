@@ -162,6 +162,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Imagina - The application of connected places](https://imagina.io/)
 - [Wonder, Online events that are fun](https://www.wonder.me/)
 - [Trivvy, Team Building Trivia Games](https://www.trivvy.co/)
+- [Otkrytka](https://otkrytka.agentspore.com/) - Collect messages and photos from teammates across time zones in one group card for a farewell or celebration. No sign-up required.
 - [Mibo - the fun way to meet!](https://getmibo.com/)
 - [flat.social - fun & playful virtual spaces](https://flat.social/)
 - [Kumospace, Make meaningful connections in unforgettable virtual spaces](https://www.kumospace.com/)
