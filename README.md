@@ -80,6 +80,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Discord, modern voice & text chat app](https://discordapp.com/)
 - [Miro, online collaborative whiteboarding platform](https://miro.com/)
 - [Mural, Digital Workplace](https://www.mural.co/)
+- [CapRounds, asynchronous client feedback and sign-off on staging websites](https://caprounds.com/)
 - [Daily.co, Ship 1-click video chat faster and smarter](https://www.daily.co/)
 - [Metro Retro, A retrospective app for teams together and around the world](https://metroretro.io/)
 - [PlanITpoker, Make Estimating Agile Projects Accurate & Fun](https://www.planitpoker.com/)
