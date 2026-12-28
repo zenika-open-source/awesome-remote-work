@@ -93,6 +93,8 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
 
+- [SleepCalcPro, free sleep calculator to plan bedtime and wake-up times around 90-minute sleep cycles for a consistent remote-work routine](https://sleepcalcpro.com)
+
 ## 🤖 Automation
 
 - [Geekbot, Asynchronous stand-up meetings in Slack](https://geekbot.com/)
