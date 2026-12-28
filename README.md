@@ -65,6 +65,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [The Remote Product Manager's Playbook](https://www.productcompass.pm/p/the-remote-product-manager-playbook)
 - [Remote Excellence](https://remote-excellence.guide) - 40 principles for running remote-first teams, covering trust, async communication, tools, hiring, and scaling
 - [How to check visa requirements for a team offsite by Altavelo](https://altavelo.eu/blog/how-to-check-visa-requirements-for-a-team-offsite)
+- [Farside Where Can I Go?](https://farside.earth/go/) - Shows where people with different passports, in different cities, can all fly direct, and who needs a visa. Free, no sign-up
 
 ## 💪 Productivity
 - [Notah.ai - AI-powered meeting notes, transcription, and action items, an AI Executive Assistant](https://notah.ai)
