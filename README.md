@@ -92,7 +92,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
 - [Bubbles, show what you're talking about](https://www.usebubbles.com/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
-
+- [Cotton, an AI assistant Chrome extension for remote workers that builds a Today page each morning and keeps notes from every call](https://www.heycotton.app/for/remote-workers)
 ## 🤖 Automation
 
 - [Geekbot, Asynchronous stand-up meetings in Slack](https://geekbot.com/)
@@ -157,7 +157,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [Speakeasy: A place for communities and friends](https://speakeasy.co/)
 - [Gather, Better spaces to gather around](https://gather.town/)
 - [Work Adventure, meetups and virtual office as a 2D game](https://workadventu.re/)
-- [PlaceMeet](https://www.placemeet.fr)
+- [Cotton, an AI assistant Chrome extension for remote workers that builds a Today page each morning and keeps notes from every call](https://www.heycotton.app/for/remote-workers)- [PlaceMeet](https://www.placemeet.fr)
 - [SpatialChat](https://spatial.chat/)
 - [Imagina - The application of connected places](https://imagina.io/)
 - [Wonder, Online events that are fun](https://www.wonder.me/)
