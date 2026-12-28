@@ -87,6 +87,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [The Collaboration Superpowers](https://www.collaborationsuperpowers.com/remote-resources/)
 - [Excalidraw, free, feature-filled and live collaboration mode tool for quickly mocking up UIs](https://excalidraw.com/)
 - [Calendly helps you schedule meetings without the back-and-forth emails](https://calendly.com/)
+- [Four Mondays, a calculator for comparing time outside working hours in London, Singapore and New York](https://remoteworkpicks.com/posts/best-time-zone-tools-remote-teams-fair-scheduling/#who-takes-the-early-calls-over-four-weeks)
 - [Matrix - An open network for secure, decentralized communication](https://matrix.org/)
 - [Dotstorming - A space for real-time group brainstorming and decision making](https://dotstorming.com/)
 - [Taskade - All-in-one organization & collaboration platform offering free upgrades during COVID-19](https://taskade.com/)
