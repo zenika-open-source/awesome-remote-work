@@ -191,6 +191,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [RoleWeek](https://roleweek.com/remote/) - Remote developer jobs open to the US or Canada, posted in the last 7 days, read from employers' own careers sites and checked daily. Free, no account.
 - [AI Gig Scout](https://aigigscout.com/?utm_source=zenika&utm_medium=directory&utm_campaign=aigigscout_growth) - Free directory of remote AI training, evaluation and expert gigs from Micro1, Mercor, SME Careers and more. No account needed.
 - [vaguinhas](https://vaguinhas.com.br) - Remote and hybrid jobs in Brazil, in Portuguese, collected daily from companies' own career pages.
+- [Daily Remote Jobs](https://github.com/Digidai/daily-remote-jobs) - Open-source list of remote roles in 12 categories, refreshed daily by a GitHub Action, with JSON, CSV and Atom feed.
 
 ## 🏡 Equipment
 
