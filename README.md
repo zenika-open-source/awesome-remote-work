@@ -166,6 +166,7 @@ The Best Way to Totally Stress Out Your Team by Basecamp](https://basecamp.com/g
 - [flat.social - fun & playful virtual spaces](https://flat.social/)
 - [Kumospace, Make meaningful connections in unforgettable virtual spaces](https://www.kumospace.com/)
 - [Eventfinity, The Best All-In-One Hybrid Event Platform](https://www.eventfinity.co/)
+- [GiftBack](https://joingiftback.com) - Free, no-guest-account remote team event tools for virtual White Elephant games (Zoom/Teams), Secret Santa exchanges, Employee Appreciation Day swaps, and remote coworker virtual baby showers.
 
 ## 🧳 Jobs
 
